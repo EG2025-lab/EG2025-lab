@@ -1,3 +1,15 @@
+## Aggiornamento cumulativo · 22 novembre 2026
+
+La beta riservata al banco serve la versione 0.7.680-beta. L’ultima versione osservata nello staging ordinario è 0.7.680-beta. I due ambienti usano dati di account separati. Il rilascio al banco è straordinario e il controllo funzionale della 0.7.680-beta ha avuto esito negativo. L’ultima versione con qualifica funzionale resta 0.7.655-beta.
+
+Dalla 0.7.620 tre promozioni mirate hanno verificato confezioni, ricerca normativa e quesiti misti. Le prove cliniche hanno mostrato risultati parziali. In staging sono stati osservati il riuso di passaggi istituzionali e l’evidenziazione delle informazioni da verificare. La riprova della 0.7.680 sulla ricetta non ripetibile ha ammesso la domanda e fermato la risposta prima della consegna. Il caso resta aperto.
+
+La valutazione professionale estesa, il confronto indipendente e la validazione clinica umana restano aperti. I risultati riguardano i casi osservati.
+
+[Stato e trasparenza](https://sophia-pharmacy.enricogiuliano.chatgpt.site/transparency) · [Testing](https://github.com/EG2025-lab/sophia-pharmacy/blob/main/docs/TESTING.md)
+
+---
+
 ## Checkpoint 620 · 21 novembre 2026
 
 SOPHIA 0.7.620-beta è qualificata nella beta riservata. La promozione ha verificato le medesime immagini di app e bridge in staging e al banco. Tre turni successivi nella stessa conversazione hanno chiarito il periodo e conservato il contesto. Tre ulteriori richieste, con un controllo su mobile, hanno verificato la scheda di confezione, un seguito sulle interazioni e una domanda indipendente sugli stampati.
