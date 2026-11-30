@@ -1,3 +1,15 @@
+## Checkpoint 720 · 2026-11-30
+
+0.7.726-beta ha superato due prove mirate ed è stata verificata al 100% nello staging ordinario e nella beta riservata con le stesse immagini di app e bridge. Le prove hanno verificato un quesito congiunto AIFA e Normativa e il recupero del rapporto primario di uno studio clinico. Gli account dei due ambienti restano separati.
+
+Dall’aggiornamento straordinario della 0.7.680 il lavoro ha esteso la lettura degli stampati AIFA legati alla confezione, la ricerca dell’articolo pertinente e della versione richiesta in Normattiva, e il recupero degli studi primari. Le ricevute di Test Luna distinguono i riferimenti presentati, le fonti rilette e i passaggi acquisiti prima di Sol. Questi riscontri riguardano i percorsi provati.
+
+La valutazione professionale estesa al banco, il confronto indipendente e la validazione clinica umana restano aperti.
+
+[Stato e trasparenza](https://sophia-pharmacy.enricogiuliano.chatgpt.site/transparency) · [Testing](https://github.com/EG2025-lab/sophia-pharmacy/blob/main/docs/TESTING.md)
+
+---
+
 ## Aggiornamento cumulativo · 22 novembre 2026
 
 La beta riservata al banco serve la versione 0.7.680-beta. L’ultima versione osservata nello staging ordinario è 0.7.680-beta. I due ambienti usano dati di account separati. Il rilascio al banco è straordinario e il controllo funzionale della 0.7.680-beta ha avuto esito negativo. L’ultima versione con qualifica funzionale resta 0.7.655-beta.
