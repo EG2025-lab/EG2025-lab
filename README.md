@@ -1,3 +1,9 @@
+## Checkpoint 740 · 2026-12-01
+
+La 0.7.747 riprende il perimetro qualificato AIFA, Normativa mirata e interfaccia. La nuova prova in staging ha identificato una confezione AIC senza chiamate ai modelli. Nelle campagne precedenti erano riuscite 50 prove mirate su 25 codici e una prova normativa con lettura degli atti. La beta riservata al banco e lo staging ordinario sono stati verificati al 100% sulle stesse immagini.
+
+Nelle bozze della riprova clinica mirata della 0.7.746 compare un passaggio pertinente. Il controllo di copertura ha fermato la consegna. La validazione clinica indipendente resta aperta.
+
 ## Checkpoint 720 · 2026-11-30
 
 0.7.726-beta ha superato due prove mirate ed è stata verificata al 100% nello staging ordinario e nella beta riservata con le stesse immagini di app e bridge. Le prove hanno verificato un quesito congiunto AIFA e Normativa e il recupero del rapporto primario di uno studio clinico. Gli account dei due ambienti restano separati.
