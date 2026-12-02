@@ -1,3 +1,15 @@
+## Checkpoint 760 · 2026-12-02
+
+La beta riservata al banco e lo staging ordinario servono 0.7.764-beta.
+
+Nel periodo successivo alla 0.7.747, un controllo documentale su 1.000 codici ha trovato 990 corrispondenze dirette nella banca dati AIFA e dieci identità in un catalogo ufficiale datato. Nel lotto di chat ordinarie in staging sono documentate 11 delle 50 confezioni previste, con dieci esiti corretti e uno parziale fra le versioni 0.7.759, 0.7.762 e 0.7.763. La riprova del caso parziale sulla 0.7.764 ha verificato il campo di rimborsabilità con la fonte AIFA della confezione esatta.
+
+Sono documentate otto delle dieci domande del lotto web e cinque delle dieci domande del lotto normativo. Una riprova web sulla 0.7.764 ha verificato confezioni e identificativi commerciali. Due riprove di formalismi di prescrizione, osservate rispettivamente sulle versioni 0.7.761 e 0.7.763, hanno superato il riesame delle singole risposte. Le riprove sono registrate a parte rispetto alle domande distinte dei lotti.
+
+Il Test completo sulla 0.7.756 ha consegnato sette risposte in staging, tre corrette, due parziali e due insufficienti. Nel lotto Luna 1.2 sulla 0.7.760, tre richieste su quattro hanno soddisfatto i criteri prima della composizione. Nel caso misto, la confezione AIFA corrispondeva e il percorso clinico ha recuperato uno studio con un acronimo simile. La beta ha superato una qualifica funzionale mirata. Restano aperte la valutazione professionale estesa e la validazione clinica indipendente.
+
+[Stato e trasparenza](https://sophia-pharmacy.enricogiuliano.chatgpt.site/transparency)
+
 ## Checkpoint 740 · 2026-12-01
 
 La 0.7.747 riprende il perimetro qualificato AIFA, Normativa mirata e interfaccia. La nuova prova in staging ha identificato una confezione AIC senza chiamate ai modelli. Nelle campagne precedenti erano riuscite 50 prove mirate su 25 codici e una prova normativa con lettura degli atti. La beta riservata al banco e lo staging ordinario sono stati verificati al 100% sulle stesse immagini.
